@@ -9,4 +9,4 @@ For best imitation head to https://github.com/Zairus/MegaLoot/tree/master/src/ma
 
 ### ETC
 
-If you want to check out items in creative, run `/setblock ~ ~ ~ minecraft:chest{LootTable:"megaloot:weaponcase_XYZ"} replace`, where XYZ represents the rarity of the weaponcase - it can be `common`, `rare` or `epic`.
+If you want to check out items in creative, run `/setblock ~ ~ ~ minecraft:chest{LootTable:"chests/end_city_treasure"} destroy`.
